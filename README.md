@@ -19,4 +19,4 @@ Across these dimensions, the central question is: **How can we establish that an
 
 By connecting theoretical foundations with research evidence, practical implementations, and reproducible experiments, Concept2Code presents a unified perspective on the technical and methodological challenges of trustworthy AI agents. It also identifies limitations, unresolved questions, and opportunities for further research towards AI systems whose capabilities can be evaluated, verified, and governed with greater confidence.
 
-Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+**Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.**
