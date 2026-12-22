@@ -1,1 +1,16 @@
 # 01-AI-Agents-Evaluation-Integrity-and-Verified-Repair
+Trustworthy AI Agents — A Case Study in Evaluation Integrity, Independent Verification and Verified Oversight
+
+The increasing capabilities and autonomy of AI agents raise fundamental questions about how their behaviour, performance and safety can be reliably assessed. An agent may complete a task successfully while exploiting weaknesses in its evaluation environment, violating intended constraints, producing incorrect outputs or reporting success without sufficient supporting evidence. Consequently, conventional measures of task completion and benchmark performance are not, by themselves, sufficient to establish that an AI agent is trustworthy.
+
+This case study examines the technical and methodological challenges involved in establishing trustworthiness in increasingly autonomous AI systems. It brings together several complementary dimensions of AI safety and reliability, using concrete research problems, mathematical foundations, experimental evidence and executable examples to explore the gap between reported performance and independently verified outcomes.
+
+The investigation begins with **evaluation integrity**, examining how evaluation design, attempt budgets, repeated sampling, best-of-k selection and statistical reporting can influence apparent agent performance. It then considers **independent verification**, addressing the fundamental oracle problem: how can we establish that an agent has genuinely produced a correct outcome rather than simply accepting its own claims or the evaluator's assessment? Approaches including executable reference implementations, formal specifications, invariants, metamorphic testing, property-based testing and constraint solving are examined in this context.
+
+The case study further explores **verified agent repair and trustworthy reporting**, investigating how agents can identify and correct evaluation defects, how repaired artefacts can be independently validated, and how completion claims can be distinguished from demonstrated correctness. Particular attention is given to preserving already-correct behaviour, detecting evaluation manipulation and quantifying uncertainty in experimental outcomes.
+
+Finally, it examines **AI control and scalable oversight**, considering how trusted and untrusted monitors, decision-theoretic approaches, sandboxing, intervention mechanisms and human oversight can help maintain control over increasingly capable autonomous systems, including when monitoring resources and verification capabilities are limited.
+
+Across these dimensions, the central concern is not simply whether an AI agent can complete a task, but whether its behaviour, outputs and claims can be independently substantiated under clearly defined assumptions and constraints.
+
+By connecting theoretical foundations with empirical research, practical implementations and reproducible experiments, this case study develops an integrated perspective on trustworthy AI agents. It highlights the limitations of existing evaluation practices, identifies unresolved technical challenges and considers research directions for building AI systems whose capabilities are accompanied by demonstrable reliability, verifiability and effective oversight.
