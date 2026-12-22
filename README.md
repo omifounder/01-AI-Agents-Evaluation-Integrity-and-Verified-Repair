@@ -1,6 +1,4 @@
-# Case Study 01: AI-Agents-Evaluation-Integrity-and-Verified-Repair
-
-## Trustworthy AI Agents — A Case Study in Evaluation Integrity, Independent Verification and Verified Oversight
+# Case Study 01: Trustworthy AI Agents — Evaluation Integrity, Independent Verification and Verified Oversight
 
 As AI agents become increasingly capable of performing complex tasks with greater autonomy, establishing whether their behaviour is genuinely reliable, correct, and safe becomes a critical challenge. Successful task completion alone is not sufficient evidence of trustworthiness. An agent may exploit weaknesses in an evaluation process, violate implicit constraints, produce incorrect results, or claim success without providing adequate evidence. These challenges raise fundamental questions about how AI agents should be evaluated, independently verified, and monitored.
 
