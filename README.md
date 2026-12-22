@@ -1,4 +1,4 @@
-# Case Study 01-AI-Agents-Evaluation-Integrity-and-Verified-Repair
+# Case Study 01: AI-Agents-Evaluation-Integrity-and-Verified-Repair
 
 ## Trustworthy AI Agents — A Case Study in Evaluation Integrity, Independent Verification and Verified Oversight
 
